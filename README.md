@@ -1,14 +1,14 @@
-# WPBK Backup & Migrate
+# Nivobi Backup & Migration
 
 Back up a whole WordPress site into one file, and restore it onto the same site or move it to another one.
 
-**[⬇ Download the latest version](https://github.com/nivobi/wpbk-releases/releases/latest)**
+**[⬇ Download the latest version](https://github.com/nivobi/nivobi-backup-releases/releases/latest)**
 
-![The WPBK dashboard](assets/overview.png)
+![The dashboard](assets/overview.png)
 
 ## What it does
 
-- **One-click backups** of the database, uploads, plugins and themes into a single `.wpbk` file.
+- **One-click backups** of the database, uploads, plugins and themes into a single `.nivobi` file.
 - **Scheduled backups** daily, weekly, monthly or quarterly, with old copies cleaned up automatically.
 - **Off-site storage** on Google Drive, Dropbox, S3-compatible storage or an SFTP server.
 - **Restore and move** a site in a few guided steps. The backup is checked before anything changes, and a safety
@@ -22,11 +22,13 @@ Back up a whole WordPress site into one file, and restore it onto the same site 
 
 ## Install
 
-1. Download `wpbk-<version>.zip` from the [latest release](https://github.com/nivobi/wpbk-releases/releases/latest).
+1. Download `nivobi-backup-<version>.zip` from the [latest release](https://github.com/nivobi/nivobi-backup-releases/releases/latest).
 2. In WordPress, go to **Plugins → Add New Plugin → Upload Plugin**, choose the zip and click **Install Now**.
-3. Click **Activate**. The dashboard is under **WPBK Backup** in the admin menu.
+3. Click **Activate**. The dashboard is under **Nivobi Backup** in the admin menu.
 
 Nothing runs on its own until you turn it on.
+
+Upgrading from WPBK (0.8.0 or older)? It was renamed to Nivobi Backup & Migration in 0.9.0 and the old builds cannot update to it. Delete the old WPBK plugin and install the new zip.
 
 ## Updates
 
