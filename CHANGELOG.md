@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.9.1
+- Installer for an empty server: wp-admin/install.php and wp-admin/setup-config.php stay out of the folder until the restore is done, so nobody can take over the half-installed site through them.
+
 ## 0.9.0
 - Renamed to Nivobi Backup & Migration (folder nivobi-backup). Backups are now .nivobi files and the WP-CLI command is wp nivobi. Builds named WPBK (0.8.0 and older) cannot update to this one: delete the old plugin and install this zip.
 - Prepared for wordpress.org: Plugin Check clean, readme.txt, a build without the GitHub updater.
